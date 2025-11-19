@@ -1,0 +1,225 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    color: #ffffff;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.logo h1 {
+    font-size: 4rem;
+    font-weight: 900;
+    color: #FFD700;
+    margin-bottom: 0;
+}
+
+.crown {
+    font-size: 3rem;
+}
+
+.tagline {
+    font-size: 1.2rem;
+    color: #cccccc;
+    letter-spacing: 2px;
+    margin-top: -10px;
+}
+
+h2 {
+    font-size: 3rem;
+    margin: 40px 0 20px;
+    line-height: 1.2;
+}
+
+.subtitle {
+    font-size: 1.3rem;
+    color: #cccccc;
+    margin: 30px 0 50px;
+    line-height: 1.6;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn-primary, .btn-secondary {
+    padding: 18px 40px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+    color: #1a1a1a;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(255, 215, 0, 0.4);
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 2px solid #FFD700;
+    color: #FFD700;
+}
+
+.btn-secondary:hover {
+    background: #FFD700;
+    color: #1a1a1a;
+}
+
+.demo-section, .form-section {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.demo-container, .form-container {
+    background: #2d2d2d;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 500px;
+    max-height: 80vh;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.demo-header, .form-header {
+    background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+    color: #1a1a1a;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.demo-header button, .form-header button {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #1a1a1a;
+}
+
+.chat-messages {
+    height: 400px;
+    overflow-y: auto;
+    padding: 20px;
+}
+
+.bot-message, .user-message {
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 15px;
+    max-width: 80%;
+}
+
+.bot-message {
+    background: #3a3a3a;
+    margin-right: auto;
+}
+
+.user-message {
+    background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+    color: #1a1a1a;
+    margin-left: auto;
+    text-align: right;
+}
+
+.chat-input-container {
+    display: flex;
+    padding: 20px;
+    gap: 10px;
+    border-top: 1px solid #444;
+}
+
+#user-input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 25px;
+    border: 1px solid #555;
+    background: #3a3a3a;
+    color: #fff;
+    font-size: 1rem;
+}
+
+.chat-input-container button {
+    padding: 12px 30px;
+    background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+    border: none;
+    border-radius: 25px;
+    color: #1a1a1a;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+form {
+    padding: 30px;
+}
+
+form label {
+    display: block;
+    margin: 15px 0 5px;
+    font-weight: 600;
+    color: #FFD700;
+}
+
+form input, form textarea, form select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #555;
+    background: #3a3a3a;
+    color: #fff;
+    font-size: 1rem;
+}
+
+form button {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.success-message {
+    padding: 30px;
+    text-align: center;
+    font-size: 1.2rem;
+    color: #4CAF50;
+}
+
+@media (max-width: 768px) {
+    h2 { font-size: 2rem; }
+    .subtitle { font-size: 1rem; }
+    .cta-buttons { flex-direction: column; }
+}

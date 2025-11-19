@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ImmobilBot Pro - R.E. PropTech Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="hero">
+        <div class="container">
+            <div class="logo">
+                <h1>R.E. <span class="crown">👑</span></h1>
+                <p class="tagline">PropTech Solutions</p>
+            </div>
+            
+            <h2>Il Primo Chatbot Intelligente<br>per Agenzie Immobiliari</h2>
+            
+            <p class="subtitle">
+                Qualifica automaticamente i lead 24/7.<br>
+                Aumenta conversioni del 40%. Risparmia 15 ore/settimana.
+            </p>
+            
+            <div class="cta-buttons">
+                <button onclick="openDemo()" class="btn-primary">
+                    🎯 Prova Demo Live
+                </button>
+                <button onclick="openForm()" class="btn-secondary">
+                    📞 Richiedi Consulenza
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div id="demo-section" class="demo-section" style="display:none;">
+        <div class="demo-container">
+            <div class="demo-header">
+                <h3>Demo Live - ImmobilBot</h3>
+                <button onclick="closeDemo()">✕</button>
+            </div>
+            
+            <div id="chat-messages" class="chat-messages">
+                <div class="bot-message">
+                    👋 Ciao! Sono ImmobilBot. Ti aiuto a trovare la casa perfetta.<br>
+                    Stai cercando di <strong>comprare</strong> o <strong>vendere</strong>?
+                </div>
+            </div>
+            
+            <div class="chat-input-container">
+                <input 
+                    type="text" 
+                    id="user-input" 
+                    placeholder="Scrivi qui la tua risposta..."
+                    onkeypress="if(event.key==='Enter') sendMessage()"
+                >
+                <button onclick="sendMessage()">Invia</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="form-section" class="form-section" style="display:none;">
+        <div class="form-container">
+            <div class="form-header">
+                <h3>Richiedi Preventivo Custom</h3>
+                <button onclick="closeForm()">✕</button>
+            </div>
+            
+            <form id="contact-form" onsubmit="submitForm(event)">
+                <label>Nome Agenzia *</label>
+                <input type="text" name="agency" required>
+                
+                <label>Tuo Nome *</label>
+                <input type="text" name="name" required>
+                
+                <label>Email *</label>
+                <input type="email" name="email" required>
+                
+                <label>Telefono *</label>
+                <input type="tel" name="phone" required>
+                
+                <label>Sito Web Attuale</label>
+                <input type="url" name="website">
+                
+                <label>Cosa ti serve? *</label>
+                <textarea name="needs" rows="4" required></textarea>
+                
+                <label>Budget Indicativo</label>
+                <select name="budget">
+                    <option>€500 - €1.000</option>
+                    <option>€1.000 - €2.500</option>
+                    <option>€2.500 - €5.000</option>
+                    <option>€5.000+</option>
+                </select>
+                
+                <button type="submit" class="btn-primary">
+                    📨 Invia Richiesta
+                </button>
+            </form>
+            
+            <div id="form-success" style="display:none;" class="success-message">
+                ✅ Richiesta inviata! Ti contatteremo entro 24h.
+            </div>
+        </div>
+    </div>
+
+    <script src="chatbot.js"></script>
+</body>
+</html>
